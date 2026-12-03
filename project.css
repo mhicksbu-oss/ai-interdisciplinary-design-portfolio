@@ -160,6 +160,47 @@ img { display: block; width: 100%; }
 .process-note p + p { margin-top: 1.15em; }
 .process-note strong { font-size: 0.8em; letter-spacing: 0.08em; text-transform: uppercase; }
 
+.revision-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: clamp(16px, 2.5vw, 34px);
+  align-items: center;
+}
+
+.revision-comparison article {
+  min-height: 100%;
+  padding: clamp(22px, 3.5vw, 42px);
+  border: 1px solid var(--line);
+}
+
+.revision-comparison article:last-child {
+  color: var(--pink);
+  background: var(--ink);
+}
+
+.revision-comparison span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.revision-comparison h3 {
+  margin: 22px 0 18px;
+  font-size: clamp(1.45rem, 2.5vw, 2.35rem);
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+
+.revision-comparison ul {
+  margin: 0;
+  padding-left: 1.15em;
+  line-height: 1.5;
+}
+
+.revision-comparison li + li { margin-top: 0.65em; }
+.revision-comparison__arrow { font-size: 1.4rem !important; }
+
 .project-step--square .project-step__image { max-width: 900px; }
 
 .project-step--wide .project-step__image {
@@ -336,6 +377,8 @@ img { display: block; width: 100%; }
   .project-prompt { grid-template-columns: 1fr; gap: 14px; }
   .project-step { grid-template-columns: 1fr; gap: 12px; }
   .project-step__label { position: static; }
+  .revision-comparison { grid-template-columns: 1fr; }
+  .revision-comparison__arrow { rotate: 90deg; justify-self: center; }
   .project-actions { padding-left: 0; }
   .project-facts { grid-template-columns: 1fr; }
   .game-preview h2 { bottom: 110px; }

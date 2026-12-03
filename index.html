@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#work">Skip to selected work</a>
     <main>
       <section class="hero page-shell" aria-labelledby="page-title">
         <header class="hero__header">
@@ -60,7 +61,7 @@
         </div>
       </section>
 
-      <section class="projects page-shell" aria-label="Selected projects">
+      <section id="work" class="projects page-shell" aria-label="Selected projects">
         <article class="project-card">
           <div class="project-card__visual project-card__visual--cover">
             <a class="project-card__main-link" href="album-cover.html" aria-label="View the Album Cover project">
@@ -68,6 +69,7 @@
             </a>
           </div>
           <h2>Album Cover</h2>
+          <p class="project-card__summary">Image direction, iteration, and Y2K-inspired art direction.</p>
         </article>
 
         <article class="project-card">
@@ -77,15 +79,23 @@
             </a>
           </div>
           <h2>Studio Design</h2>
+          <p class="project-card__summary">A daylight-focused architecture studio developed through image and 3D experiments.</p>
         </article>
 
-        <article class="project-card">
+        <article class="project-card project-card--featured">
           <div class="project-card__visual project-card__visual--game">
             <a class="project-card__main-link" href="game-proposal.html" aria-label="View the Don't Look Twice playable game project">
               <img class="project-card__main" src="assets/game-proposal.svg" alt="Don't Look Twice game artwork with layered afterimage doorways" />
             </a>
           </div>
-          <h2>Don't Look Twice</h2>
+          <div class="project-card__heading">
+            <div>
+              <p class="project-card__eyebrow">Final project · Playable experience</p>
+              <h2>Don't Look Twice</h2>
+              <p class="project-card__summary">A perceptual thriller where noticing changes—and deciding what to trust—determines which version of reality survives.</p>
+            </div>
+            <a class="project-card__cta" href="game-proposal.html">View case study →</a>
+          </div>
         </article>
       </section>
     </main>
