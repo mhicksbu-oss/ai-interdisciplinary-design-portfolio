@@ -160,6 +160,47 @@ img { display: block; width: 100%; }
 .process-note p + p { margin-top: 1.15em; }
 .process-note strong { font-size: 0.8em; letter-spacing: 0.08em; text-transform: uppercase; }
 
+.final-updates {
+  border: 1px solid var(--line);
+  background: var(--ink);
+  color: var(--pink);
+}
+
+.final-updates__intro {
+  max-width: 760px;
+  margin: 0;
+  padding: clamp(24px, 4vw, 48px);
+  color: rgba(247, 185, 207, 0.78);
+  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+  line-height: 1.5;
+}
+
+.final-updates__list {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+  counter-reset: update;
+  border-top: 1px solid rgba(247, 185, 207, 0.35);
+}
+
+.final-updates__list li {
+  min-height: 210px;
+  padding: clamp(24px, 3.5vw, 42px);
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  align-content: start;
+  gap: 14px 10px;
+  counter-increment: update;
+  border-bottom: 1px solid rgba(247, 185, 207, 0.28);
+}
+
+.final-updates__list li:nth-child(odd) { border-right: 1px solid rgba(247, 185, 207, 0.28); }
+.final-updates__list li::before { content: "0" counter(update); color: #e7ff4f; font: 0.68rem Arial, sans-serif; letter-spacing: 0.1em; }
+.final-updates__list strong { font-size: clamp(1.05rem, 1.7vw, 1.4rem); line-height: 1.15; }
+.final-updates__list span { grid-column: 2; color: rgba(247, 185, 207, 0.7); line-height: 1.5; }
+
 .revision-comparison {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
@@ -379,6 +420,9 @@ img { display: block; width: 100%; }
   .project-step__label { position: static; }
   .revision-comparison { grid-template-columns: 1fr; }
   .revision-comparison__arrow { rotate: 90deg; justify-self: center; }
+  .final-updates__list { grid-template-columns: 1fr; }
+  .final-updates__list li { min-height: 0; }
+  .final-updates__list li:nth-child(odd) { border-right: 0; }
   .project-actions { padding-left: 0; }
   .project-facts { grid-template-columns: 1fr; }
   .game-preview h2 { bottom: 110px; }
